@@ -24,6 +24,3 @@ AI/ML engineer in training @ UT Dallas. I build and ship full-stack AI products 
 
 ### Reach me
 [Portfolio](https://sithranjansuresh.vercel.app) · [LinkedIn](https://linkedin.com/in/sithranjansuresh) · [contactsithranjansuresh@gmail.com](mailto:contactsithranjansuresh@gmail.com)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sithranjan-Suresh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sithranjan-Suresh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
