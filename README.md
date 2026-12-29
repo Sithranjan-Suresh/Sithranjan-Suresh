@@ -1,29 +1,23 @@
 # Sithranjan Suresh
 
-AI/ML engineer in training @ UT Dallas. I build and ship full-stack AI products end to end, data pipeline through interface, and I'd rather report an honest negative result than a flattering one.
+I'm a computer science student at UT Dallas. I build machine learning and full-stack AI projects, and I'm looking for a Summer 2027 internship in AI/ML or software engineering.
 
-**ACM Research Lead**, Spring 2027 · **4 hackathon awards**, including 1st at BeanHacks · **ML curriculum designer** (taught 30+ students, zero background → deployed models)
+- ACM Research Lead for Spring 2027
+- Technical Lead of CS/Engineering at biotechUTD, where I designed and taught a 4-week ML course to 30+ students with no ML background
+- Awards at four hackathons, including 1st place at BeanHacks
 
-### What I'm building
-- 🧠 Currently: leading an undergraduate AI research team, plus agents and RAG
-- 🛠️ Recently shipped: an insurance denial-to-appeal app with RAG, an AAC communication tool for aphasia, and an AI drink-recipe engine
-- 📈 Always: honest evaluation over impressive-sounding claims
-
-### Featured builds
-| Project | What it does | Stack |
+### Projects
+| Project | What it does | Built with |
 |---|---|---|
-| **ASCEND** — *ACM Research* | Built the variant-generation stage of a 5-person project (~1,100 variants from 92 puzzles); the team's fine-tuned DeepSeek-Coder-1.3B went from 5.9% → 14.0% pass@1 on Microsoft's P3 benchmark | LLM pipelines, quantization, GRPO |
-| [**CLAIRO**](https://github.com/Sithranjan-Suresh/clairo) | Insurance denial PDF → cited appeal letter, using RAG over 20+ payer policy PDFs, a PostgreSQL job queue and 120 tests. Built with a teammate | FastAPI, React, PostgreSQL, ChromaDB |
-| [**Voca**](https://devpost.com/software/voca-mwcq82) — *Mystery Award, Ctrl+V Hackathon* | 49-concept AAC app for aphasia; sub-1s first-token streaming, offline-capable PWA | FastAPI, Groq, ElevenLabs, PWA |
-| [**Palette**](https://palette-two-coral.vercel.app/) — *1st Place, BeanHacks* | AI café-drink engine; deterministic flavor-gap search before the LLM call, Python verifier checks every recipe against stock rules | FastAPI, Groq, Docker |
-| [**Ice in His Veins**](https://iceinhisveins.vercel.app/) — *2nd Place, AQX Data Bowl 2.0* | Empirical-Bayes "Pressure Fingerprint" metric across 63K+ NFL dropbacks; 8-test pytest suite validates the stats | Python, nflverse, GSAP |
-| [**Injury Risk ML Curriculum**](https://github.com/Sithranjan-Suresh/injury-risk-ml-curriculum) | The 4-week applied-ML curriculum I designed solo and taught to 30+ students, EDA through deployment | scikit-learn, FastAPI |
+| **ASCEND** (ACM Research) | A 5-person project that trains a small code model on easier versions of hard Python puzzles. I built the stage that turned 92 puzzles into about 1,100 variants. The team's fine-tuned model went from 5.9% to 14.0% pass@1 on Microsoft's P3 benchmark. | DeepSeek-Coder-1.3B, 4-bit quantization, GRPO |
+| [**CLAIRO**](https://github.com/Sithranjan-Suresh/clairo) | Turns insurance denial letters into draft appeals that cite the insurer's own policy. I built the backend, on a team of two. [Demo](https://clairo-claims.vercel.app) | FastAPI, React, PostgreSQL, ChromaDB |
+| [**Voca**](https://github.com/Sithranjan-Suresh/voca) (Mystery Award, Ctrl+V Hackathon) | Tap a few ideas and Voca writes the full sentence and says it out loud. For people with aphasia. [Try it](https://voca-opal.vercel.app/) | FastAPI, React, Groq, SSE |
+| [**Palette**](https://github.com/Sithranjan-Suresh/palette) (1st Place, BeanHacks) | Invents new café drinks from the ingredients you have in stock, then checks every recipe in plain Python. [Try it](https://palette-two-coral.vercel.app/) | FastAPI, React, Groq |
+| [**Ice in His Veins**](https://github.com/Sithranjan-Suresh/ice-in-his-veins) (2nd Place, AQX Data Bowl 2.0) | Uses 63,554 NFL dropbacks to show that small samples doubled the apparent "clutch" gap between nine quarterbacks. [Try it](https://iceinhisveins.vercel.app/) | Python, DuckDB, React, pytest |
+| [**Injury Risk ML Curriculum**](https://github.com/Sithranjan-Suresh/injury-risk-ml-curriculum) | The slides and notebooks from the course I taught at biotechUTD. | scikit-learn, FastAPI |
 
 ### Tech
-`Python` `Java` `C/C++` `FastAPI` `React` `PostgreSQL` `scikit-learn` `XGBoost` `PyTorch` `Docker` `Git`
+Python, Java, C/C++, SQL, JavaScript, FastAPI, React, PostgreSQL, scikit-learn, XGBoost, PyTorch, Docker, Git
 
-### Reach me
+### Contact
 [Portfolio](https://sithranjansuresh.vercel.app) · [LinkedIn](https://linkedin.com/in/sithranjansuresh) · [contactsithranjansuresh@gmail.com](mailto:contactsithranjansuresh@gmail.com)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sithranjan-Suresh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sithranjan-Suresh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
