@@ -14,9 +14,9 @@ AI/ML engineer in training @ UT Dallas. I build and ship full-stack AI products 
 |---|---|---|
 | **ASCEND** — *ACM Research* | Built the variant-generation stage of a 5-person project (~1,100 variants from 92 puzzles); the team's fine-tuned DeepSeek-Coder-1.3B went from 5.9% → 14.0% pass@1 on Microsoft's P3 benchmark | LLM pipelines, quantization, GRPO |
 | [**CLAIRO**](https://github.com/Sithranjan-Suresh/clairo) | Insurance denial PDF → cited appeal letter, using RAG over 20+ payer policy PDFs, a PostgreSQL job queue and 120 tests. Built with a teammate | FastAPI, React, PostgreSQL, ChromaDB |
-| [**Voca**](https://devpost.com/software/voca-mwcq82) — *Mystery Award, Ctrl+V Hackathon* | 49-concept AAC app for aphasia; sub-1s first-token streaming, offline-capable PWA | FastAPI, Groq, ElevenLabs, PWA |
-| [**Palette**](https://palette-two-coral.vercel.app/) — *1st Place, BeanHacks* | AI café-drink engine; deterministic flavor-gap search before the LLM call, Python verifier checks every recipe against stock rules | FastAPI, Groq, Docker |
-| [**Ice in His Veins**](https://iceinhisveins.vercel.app/) — *2nd Place, AQX Data Bowl 2.0* | Empirical-Bayes "Pressure Fingerprint" metric across 63K+ NFL dropbacks; 8-test pytest suite validates the stats | Python, nflverse, GSAP |
+| [**Voca**](https://devpost.com/software/voca-mwcq82) — *Mystery Award, Ctrl+V Hackathon* | Tap a few ideas and Voca writes the full sentence and says it out loud, for people with aphasia. Emergency phrases work offline | FastAPI, React, Groq, SSE |
+| [**Palette**](https://palette-two-coral.vercel.app/) — *1st Place, BeanHacks* | Invents new café drinks from the ingredients you have in stock, then checks every recipe in plain Python | FastAPI, React, Groq |
+| [**Ice in His Veins**](https://iceinhisveins.vercel.app/) — *2nd Place, AQX Data Bowl 2.0* | Shows that small samples doubled the apparent "clutch" gap between 9 NFL quarterbacks, using empirical-Bayes shrinkage on 63,554 dropbacks | Python, DuckDB, React, pytest |
 | [**Injury Risk ML Curriculum**](https://github.com/Sithranjan-Suresh/injury-risk-ml-curriculum) | The 4-week applied-ML curriculum I designed solo and taught to 30+ students, EDA through deployment | scikit-learn, FastAPI |
 
 ### Tech
