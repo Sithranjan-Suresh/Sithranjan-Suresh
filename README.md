@@ -3,7 +3,7 @@
 I'm a computer science student at UT Dallas. I build machine learning and full-stack AI projects, and I'm looking for a Summer 2027 internship in AI/ML or software engineering.
 
 - ACM Research Lead for Spring 2027
-- Technical Lead of CS/Engineering at biotechUTD, where I designed and taught a 4-week ML course to 30+ students with no ML background
+- Technical Lead of CS/Engineering at biotechUTD, where I designed and taught a 4-week beginner ML course to 30+ students
 - Awards at four hackathons, including 1st place at BeanHacks
 
 ### Projects
